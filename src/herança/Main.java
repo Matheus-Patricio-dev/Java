@@ -1,0 +1,4 @@
+package herança;
+
+public class Main {
+}
